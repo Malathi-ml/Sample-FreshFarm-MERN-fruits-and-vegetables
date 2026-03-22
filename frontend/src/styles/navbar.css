@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+/* ══════════════════════════════════════
+   NAVBAR
+══════════════════════════════════════ */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 64px;
+  background: #fff;
+  border-bottom: 2px solid #e8f5e9;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  font-family: 'Nunito', sans-serif;
+}
+
+/* Logo */
+.navbar-logo {
+  font-size: 20px;
+  font-weight: 900;
+  color: #2e7d32;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 140px;
+}
+
+.navbar-logo span { letter-spacing: -0.3px; }
+
+/* Center Nav Links */
+.navbar-center ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.navbar-center ul li a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 18px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  color: #4a6741;
+  transition: all 0.2s;
+}
+
+.navbar-center ul li a:hover {
+  background: #f1f8e9;
+  color: #2e7d32;
+}
+
+.navbar-center ul li a.active {
+  background: #e8f5e9;
+  color: #1b5e20;
+}
+
+.nav-icon-emoji { font-size: 16px; }
+
+/* Right: user area */
+.navbar-right {
+  min-width: 180px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-avatar {
+  width: 34px;
+  height: 34px;
+  background: #4caf50;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 800;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #2e7d32;
+}
+
+.logout-btn {
+  background: #fff3e0;
+  color: #e65100;
+  border: 1px solid #ffcc80;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'Nunito', sans-serif;
+  transition: all 0.2s;
+}
+
+.logout-btn:hover {
+  background: #ffe0b2;
+}
+
+.login-nav-btn {
+  background: #4caf50;
+  color: #fff;
+  border: none;
+  padding: 9px 22px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'Nunito', sans-serif;
+  transition: all 0.2s;
+}
+
+.login-nav-btn:hover {
+  background: #388e3c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar { padding: 0 16px; }
+  .navbar-logo { min-width: auto; font-size: 17px; }
+  .user-name { display: none; }
+  .navbar-center ul li a span:last-child { display: none; }
+  .navbar-center ul li a { padding: 8px 12px; }
+}
